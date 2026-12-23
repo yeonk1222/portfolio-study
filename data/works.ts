@@ -714,6 +714,7 @@ export const works: Work[] = [
     published: false,
   },
 ];
+// featured(대표), isNew(new), published(공개/비공개)
 
 // 공개한 작업만, 최근 것 부터
 export function getPublishedWorks() {
