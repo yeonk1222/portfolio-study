@@ -1,7 +1,7 @@
 // 사이트에 쓰는 내 정보, 나중에 이메일, 소개글 추가 예정
 export const profile = {
   name: "김나연",
-  siteName: "kkk",
+  siteName: "Kimnayeon Portfolio",
   email: "yeonk1222@naver.com",
   social: [
     { label: "인스타그램", href: "https://www.instagram.com/" },

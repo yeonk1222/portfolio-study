@@ -16,7 +16,6 @@
 
 @theme inline {
   --font-sans: var(--font-pretendard);
-  --font-dunggeun: var(--font-dunggeunmo);
 }
 
 @layer base {
